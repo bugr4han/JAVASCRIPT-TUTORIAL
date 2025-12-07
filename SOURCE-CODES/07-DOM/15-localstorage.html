@@ -1,0 +1,58 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List + Local Storage</title>
+
+    <!-- Bootstrap & FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <div class="container mt-4">
+      <div class="card">
+        <div class="card-header">Todo List (Local Storage)</div>
+
+        <!-- TODO EKLEME -->
+        <div class="card-body">
+          <form id="todo-form">
+            <div class="form-group">
+              <input
+                type="text"
+                class="form-control"
+                id="todo"
+                placeholder="Bir Todo Girin"
+              />
+            </div>
+            <button type="submit" class="btn btn-danger">Todo Ekle</button>
+          </form>
+        </div>
+
+        <!-- TODO LİSTESİ -->
+        <div class="card-body">
+          <hr />
+          <h5 class="card-title" id="tasks-title">Todolar</h5>
+
+          <ul class="list-group" id="todo-list">
+            <!-- Local Storage'dan gelen todolar buraya eklenecek -->
+          </ul>
+
+          <hr />
+          <a href="#" id="clear-todos" class="btn btn-dark">
+            Tüm Taskları Temizle
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="17-local-storage.js"></script>
+  </body>
+</html>

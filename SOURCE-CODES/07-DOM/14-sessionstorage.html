@@ -1,0 +1,65 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Session Storage – Eğitici Örnek</title>
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h3 class="mb-3">Session Storage Eğitimi</h3>
+      <p class="text-muted">
+        Bu sayfa sessionStorage kullanımını temel seviyede öğretmek için
+        hazırlanmıştır.
+      </p>
+
+      <!-- VERİ EKLE -->
+      <div class="input-group mb-2">
+        <div class="input-group-prepend">
+          <span class="input-group-text">Anahtar</span>
+        </div>
+        <input
+          type="text"
+          id="addKey"
+          class="form-control"
+          placeholder="ör: user"
+        />
+        <input
+          type="text"
+          id="addValue"
+          class="form-control"
+          placeholder="ör: Ali"
+        />
+      </div>
+
+      <!-- VERİ SİL -->
+      <div class="input-group mb-3">
+        <div class="input-group-prepend">
+          <span class="input-group-text">Silinecek Anahtar</span>
+        </div>
+        <input type="text" id="deleteKey" class="form-control" />
+      </div>
+
+      <!-- BUTONLAR -->
+      <button class="btn btn-success" id="addBtn">Ekle</button>
+      <button class="btn btn-warning" id="deleteBtn">Sil</button>
+      <button class="btn btn-danger" id="clearBtn">Hepsini Temizle</button>
+
+      <hr />
+
+      <p class="text-muted">
+        Sonuçları görmek için <strong>F12 → Console</strong>
+      </p>
+    </div>
+
+    <!-- JS DOSYASI -->
+    <script src="16-session-storage.js"></script>
+  </body>
+</html>
